@@ -1,9 +1,16 @@
 
 
 # Location_Datum
-
 The Location_Datum table allows for locations to be set against a location datum. Rather than calculating everything back from the site datum it allows a user to set another datum and take distance calculations from there. This is useful if your breaking down equipment into sub sections.
+An example of how this could exist is: 
+
+Location_Site  (51.50432061281751, -0.076114962011352) (Tower Bridge - South Entrance, Road / Building interface)
+Location_Datum (51.506755654920866, -0.07471276106753444) (Tower Bridge - North Tower Ground floor)
+
+If required Datums could be nested by using the Location_Datum_Parent_ID in the Location_Datum  table. 
 
 # Location_Position 
+The Location_Position table allows a part or other item to be given a location position. The position can be either by reference to a site datum (Location_Site) or a Location Datum (set in the Location_Datum table) or by it's own coordinates. If you used a datum (benchmark) at one side of the site you could find that the MM values are astronomically high (even if you can achieve that value). It may be that in such a case then you can set a Location_Datum and then work positions form there. 
 
-The Location_Position table allows a part or other item to be given a location position. The position can be either by reference to a site datum (Location_Site) or a Location Datum (set in the Location_Datum table) or by it's own coordinates. 
+# Location_Site
+The Location_Site table allows users to set a datum that all other values stem from. If you're modelling a Power Station then you may well know that all your measurements will come from a datum point used by the entire site that's the OS Benchmark (for example). This means you can position your site globally. Then all other locations can be taken form that point. The ideal unit is MM.
