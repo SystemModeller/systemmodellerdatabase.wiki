@@ -1,5 +1,9 @@
 
 
+
+# Location Tables 
+There is duplication in the data held in the Location tables, this is undeniable. The reason for this duplication is that after careful consideration the separation of data around each of the requirements of the location, make for a simpler table structure and also should improve speed of data requests. It would be possible to have one location table, however if you start nesting location datums then the queries can become very complex and hit on performance. By separating (and admittedly duplicating) Location tasks into separate tables, only the levels of abstraction that are required at the time are queried.
+
 # Location_Datum
 The Location_Datum table allows for locations to be set against a location datum. Rather than calculating everything back from the site datum it allows a user to set another datum and take distance calculations from there. This is useful if your breaking down equipment into sub sections.
 An example of how this could exist is: 
