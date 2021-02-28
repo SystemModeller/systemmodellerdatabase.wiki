@@ -5,6 +5,7 @@ The Location_Datum table allows for locations to be set against a location datum
 An example of how this could exist is: 
 
 Location_Site  (51.50432061281751, -0.076114962011352) (Tower Bridge - South Entrance, Road / Building interface)
+
 Location_Datum (51.506755654920866, -0.07471276106753444) (Tower Bridge - North Tower Ground floor)
 
 If required Datums could be nested by using the Location_Datum_Parent_ID in the Location_Datum  table. 
