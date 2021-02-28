@@ -23,4 +23,16 @@ The Location_Position table allows a part or other item to be given a location p
 The Location_Site table allows users to set a datum that all other values stem from. If you're modelling a Power Station then you may well know that all your measurements will come from a datum point used by the entire site that's the OS Benchmark (for example). This means you can position your site globally. Then all other locations can be taken from that point. The ideal unit is MM.
 
 # Materials / Parts / Versions 
+These tables contain the building blocks for the system and as such most activities will use these tables at some point. 
+
+## Materials 
+The Materials table will offer a single point of reference for the materials used in Parts. 
+
+## Part 
+The Part table is the most important table in system. The Part is however a very small fraction, as most information resides on the Version table. 
+It's not unheard of that a Part is specified and used initially however upgrades mean that it a part becomes versioned. As each iteration of change is made then whilst the Part is the same it may well be three or four versions away from the starting point. 
+
+## Version 
+The Version table is the most important table in the system. The table contains each version of a Part or other Device. 
+Every iteration of a Part will contain a new version. That will also include compliance certificates, specification guides etc.    
 
